@@ -5,20 +5,20 @@
     { title: "ఆశ్చర్యకరుడు ఆలోచనకర్త", href: "songs/acharyakarudu alochana kartha .html", category: "worship", aliases: ["Acharyakarudu Alochana Kartha", "Acharyakarudu Alochanakartha"] },
     { title: "ఈ స్థితిలో ఉన్నానంటే", href: "songs/e sthithilo unnanante.html", category: "worship", aliases: ["E Sthithilo Unnanante", "E Sthilo Unnanante"] },
     { title: "ఎంత ప్రేమమూర్తివి యేసయ్య", href: "songs/entha prema murhtivi .html", category: "worship", aliases: ["Entha Prema Murthivi", "Entha Prema Murthivi Yessaya"] },
-    { title: "కన్న తండ్రి ఆదరించినట్లుగా", href: "songs/kannathandri.html", category: "worship", aliases: ["Kanna Thandri", "Kanna Thandri Adharinchinatuga"] },
-    { title: "కనులు మూసిన కనులు తెరిచినా", href: "songs/kannulu musina.html", category: "worship", aliases: ["Kannulu Musina", "Kanulu Musina Kanulu Therichina"] },
+    { title: "కన్న తండ్రి ఆదరించినట్లుగా", href: "songs/aradhanasongs/kannathandri.html", category: "worship", aliases: ["Kanna Thandri", "Kanna Thandri Adharinchinatuga"] },
+    { title: "కనులు మూసిన కనులు తెరిచినా", href: "songs/aradhanasongs/kannulu musina.html", category: "worship", aliases: ["Kannulu Musina", "Kanulu Musina Kanulu Therichina"] },
     { title: "నా కొండ కోట నీవే", href: "songs/konda kota neeve.html", category: "worship", aliases: ["Konda Kota Neeve"] },
-    { title: "మౌనముగా ఉండకే ఓ మనసా", href: "songs/mounamuga undake manasa.html", category: "worship", aliases: ["Mounamuga Undake Manasa"] },
+    { title: "మౌనముగా ఉండకే ఓ మనసా", href: "songs/samadhi songs/mounamuga undake manasa.html", category: "worship", aliases: ["Mounamuga Undake Manasa"] },
     { title: "నేడో రేపో నా ప్రియుడేసు", href: "songs/nedorepona.html", category: "worship", aliases: ["Nedorepona", "NedoRepo Na Priyudesu"] },
     { title: "నీ వాక్యమే నన్ను బ్రతికించెను", href: "songs/nee vakyamenanu.html", category: "worship", aliases: ["Nee Vakyamenanu", "Nee Vakyame Nanu Brathikinchennu"] },
     { title: "నిషేదించబడినది రాయి", href: "songs/neshedinchabadinadhi.html", category: "worship", aliases: ["Neshedinchabadinadhi", "Nishedhinchabadinadhi Rayii"] },
     { title: "ప్రభు దయాళుడు", href: "songs/prabhu dhayaludu.html", category: "worship", aliases: ["Prabhu Dhayaludu"] },
     { title: "స్తోత్రము స్తుతి చెల్లింతుము", href: "songs/shothramu suthi chelinthunu.html", category: "worship", aliases: ["Shothramu Suthi Chelinthunu", "Sthothramu Suthi Chelinthunu"] },
     { title: "స్తుతియింతు నీ నామము", href: "songs/sthuthiyinthu nee namamu.html", category: "worship", aliases: ["Sthuthiyinthu Nee Namamu"] },
-    { title: "యేసయ్య మాట జీవపు ఊట", href: "songs/yessaya mata jevapu uta.html", category: "worship", aliases: ["Yessaya Mata Jeevapu Uta", "Yessaya Mata Jeevapu Oota"] },
-    { title: "యేసు మనయందు మనమే యేసు నందు", href: "songs/yesu mayandhu manamesu.html", category: "worship", aliases: ["Yesu Mayandhu Manamesu", "Yesu Manayandhu Manamesu Nandhu"] },
+    { title: "యేసయ్య మాట జీవపు ఊట", href: "songs/aradhanasongs/yessaya mata jevapu uta.html", category: "worship", aliases: ["Yessaya Mata Jeevapu Uta", "Yessaya Mata Jeevapu Oota"] },
+    { title: "యేసు మనయందు మనమే యేసు నందు", href: "songs/aradhanasongs/yesu mayandhu manamesu.html", category: "worship", aliases: ["Yesu Mayandhu Manamesu", "Yesu Manayandhu Manamesu Nandhu"] },
     { title: "యేసులోనే ఉన్నది నిత్యజీవము", href: "songs/yesuloney unadhi nithya.html", category: "worship", aliases: ["Yesuloney Unadhi Nithya"] },
-    { title: "షారోను పొలములో పూసిన", href: "songs/sharonu polamulo pusina.html", category: "worship", aliases: ["Sharonu Polamulo Pusina"] },
+    { title: "షారోను పొలములో పూసిన", href: "songs/aradhanasongs/sharonu polamulo pusina.html", category: "worship", aliases: ["Sharonu Polamulo Pusina"] },
     { title: "కళ్యాణ రాగాల సందడిలో", href: "songs/wedding songs/kalyana ragala.html", category: "wedding", aliases: ["Kalyana Ragala", "Kalyana Ragala Sandhadilo"] },
     { title: "కళ్యాణం కమనీయం", href: "songs/wedding songs/kalyanam kamaniyam.html", category: "wedding", aliases: ["Kalyanam Kamaniyam"] },
     { title: "మధురం ఈ శుభ సమయం", href: "songs/wedding songs/madhuram e shubha.html", category: "wedding", aliases: ["Madhuram E Shubha", "Madhuram E Shubha Samayam"] },
@@ -39,7 +39,7 @@
     { title: "ఓ సంఘమా సర్వాంగమా", href: "songs/wedding songs/o sangama sarvangama.html", category: "wedding", aliases: ["O Sangama Sarvangama"] },
     { title: "పరమున నిర్ణయమే", href: "songs/wedding songs/paramuna nirnayame.html", category: "wedding", aliases: ["Paramuna Nirnayame"] },
     { title: "విరిసిన హృదయాలకు", href: "songs/wedding songs/virisina hrudayalaku.html", category: "wedding", aliases: ["Virisina Hrudayalaku"] },
-    { title: "రక్షకుని జన్మస్థలమా", href: "songs/christimas songs/rakshakuni janma sthalama.html", category: "christmas", aliases: ["Rakshakuni Janma Sthalama"] },
+    { title: "రక్షకుని జన్మస్థలమా", href: "songs/christimas songs/rakshakuni janma sthalama .html", category: "christmas", aliases: ["Rakshakuni Janma Sthalama"] },
     { title: "బెత్లహేములో సందడి", href: "songs/christimas songs/bethlahemulo sandhadii.html", category: "christmas", aliases: ["Bethlahemulo Sandhadii"] },
     { title: "కన్య మరియకు", href: "songs/christimas songs/kanyamariyaku.html", category: "christmas", aliases: ["Kanyamariyaku"] },
     { title: "క్రీస్తు పుట్టెను పశులపాకలో", href: "songs/christimas songs/kristhu puttenu.html", category: "christmas", aliases: ["Kristhu Puttenu"] },
@@ -68,7 +68,9 @@
     { title: "బలియైతవా నా యేసయ్యా", href: "songs/holycommunionsongs/baliayithiva na yessaya.html", category: "communion", aliases: ["Baliayithiva Na Yessaya"] },
     { title: "నీ రక్తమే నీ రక్తమే", href: "songs/holycommunionsongs/ne rakthame ne rakthame.html", category: "communion", aliases: ["Ne Rakthame Ne Rakthame"] },
     { title: "చాల చాల మంచివాడు నా యేసయ్య", href: "songs/sundayschoolsongs/chala chala manchivadu.html", category: "sunday-school", aliases: ["Chala Chala Manchivadu"] },
-    { title: "చిత్ర చిత్రాల వాడే మన యేసయ్య", href: "songs/sundayschoolsongs/chitra chitrala vade.html", category: "sunday-school", aliases: ["Chitra Chitrala Vade"] }
+    { title: "చిత్ర చిత్రాల వాడే మన యేసయ్య", href: "songs/sundayschoolsongs/chitra chitrala vade.html", category: "sunday-school", aliases: ["Chitra Chitrala Vade"] },
+    { title: "పరిశుద్ధ పరిశుద్ధ", href: "songs/wedding songs/parishudha parishudha.html", category: "wedding", aliases: ["Parishudha Parishudha"] },
+    { title: "వందనమే యేసునకు", href: "songs/wedding songs/vandhaname yesunaku.html", category: "wedding", aliases: ["Vandhaname Yesunaku"] }
   ];
   const siteRoot = new URL(".", document.currentScript.src);
 
@@ -261,6 +263,41 @@
     setStatus(success ? "Song link copied to clipboard." : "Sharing and copying are unavailable in this browser.");
   }
 
+  function compactLyricsForDisplay(panel) {
+    const lyrics = panel.querySelector("#lyrics, .lyrics");
+    if (!lyrics) return;
+
+    const hasBreaks = lyrics.querySelector("br") !== null;
+    const preserveSourceLines = !hasBreaks || lyrics.tagName === "PRE";
+    const walker = document.createTreeWalker(lyrics, NodeFilter.SHOW_TEXT);
+    const textNodes = [];
+    while (walker.nextNode()) textNodes.push(walker.currentNode);
+
+    textNodes.forEach(node => {
+      let text = (node.nodeValue || "").replace(/\r\n?/g, "\n");
+      if (preserveSourceLines) {
+        text = text
+          .replace(/[ \t]*\n(?:[ \t]*\n)+[ \t]*/g, "\n\n")
+          .replace(/^[ \t]*\n+/, "")
+          .replace(/\n+[ \t]*$/, "");
+      } else {
+        text = text.replace(/\s+/g, " ");
+      }
+      node.nodeValue = text;
+    });
+
+    const breaks = Array.from(lyrics.querySelectorAll("br"));
+    let breakRun = 0;
+    breaks.forEach(br => {
+      let previous = br.previousSibling;
+      while (previous && previous.nodeType === Node.TEXT_NODE && !previous.textContent.trim()) {
+        previous = previous.previousSibling;
+      }
+      breakRun = previous && previous.nodeName === "BR" ? breakRun + 1 : 1;
+      if (breakRun > 2) br.remove();
+    });
+  }
+
   function setupLyricFeatures(song) {
     const panel = document.querySelector(".lyric-panel");
     if (!panel || !song) return;
@@ -280,10 +317,10 @@
     reset.type = "button"; reset.textContent = "A"; reset.setAttribute("aria-label", "Reset lyric text size");
     const larger = document.createElement("button");
     larger.type = "button"; larger.textContent = "A+"; larger.setAttribute("aria-label", "Increase lyric text size");
-    let fontSize = 1.14;
+    let fontSize = 1.08;
     const applySize = () => panel.style.setProperty("--lyric-size", `${fontSize}rem`);
     smaller.addEventListener("click", () => { fontSize = Math.max(0.9, fontSize - 0.1); applySize(); });
-    reset.addEventListener("click", () => { fontSize = 1.14; applySize(); });
+    reset.addEventListener("click", () => { fontSize = 1.08; applySize(); });
     larger.addEventListener("click", () => { fontSize = Math.min(1.8, fontSize + 0.1); applySize(); });
     size.append(sizeLabel, smaller, reset, larger);
     actions.append(size);
@@ -320,6 +357,12 @@
   }
 
   function boot() {
+    const lyricPanel = document.querySelector(".lyric-panel");
+    if (lyricPanel) {
+      document.body.classList.add("song-page");
+      compactLyricsForDisplay(lyricPanel);
+    }
+
     const theme = storage.get(keys.theme, "light");
     document.documentElement.dataset.theme = theme === "dark" ? "dark" : "light";
     renderThemeButton();
