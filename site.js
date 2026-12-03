@@ -70,7 +70,8 @@
     { title: "చాల చాల మంచివాడు నా యేసయ్య", href: "songs/sundayschoolsongs/chala chala manchivadu.html", category: "sunday-school", aliases: ["Chala Chala Manchivadu"] },
     { title: "చిత్ర చిత్రాల వాడే మన యేసయ్య", href: "songs/sundayschoolsongs/chitra chitrala vade.html", category: "sunday-school", aliases: ["Chitra Chitrala Vade"] },
     { title: "పరిశుద్ధ పరిశుద్ధ", href: "songs/wedding songs/parishudha parishudha.html", category: "wedding", aliases: ["Parishudha Parishudha"] },
-    { title: "వందనమే యేసునకు", href: "songs/wedding songs/vandhaname yesunaku.html", category: "wedding", aliases: ["Vandhaname Yesunaku"] }
+    { title: "వందనమే యేసునకు", href: "songs/wedding songs/vandhaname yesunaku.html", category: "wedding", aliases: ["Vandhaname Yesunaku"] },
+    { title: "కృపామయుడా నీలోన", href: "songs/hossanaministrysongs/krupamayuda neelona.html", category: "worship", aliases: ["Krupamayuda Neelona", "Krupamayuda Neelona Nivasimpajesinandhuna"] }
   ];
   const siteRoot = new URL(".", document.currentScript.src);
 
