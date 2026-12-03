@@ -3,22 +3,22 @@
 
   const songs = [
     { title: "ఆశ్చర్యకరుడు ఆలోచనకర్త", href: "songs/acharyakarudu alochana kartha .html", category: "worship", aliases: ["Acharyakarudu Alochana Kartha", "Acharyakarudu Alochanakartha"] },
-    { title: "ఈ స్థితిలో ఉన్నానంటే", href: "songs/e sthithilo unnanante.html", category: "worship", aliases: ["E Sthithilo Unnanante", "E Sthilo Unnanante"] },
+    { title: "ఈ స్థితిలో ఉన్నానంటే", href: "songs/e sthithilo unnanante.html", category: "praise", aliases: ["E Sthithilo Unnanante", "E Sthilo Unnanante"] },
     { title: "ఎంత ప్రేమమూర్తివి యేసయ్య", href: "songs/entha prema murhtivi .html", category: "worship", aliases: ["Entha Prema Murthivi", "Entha Prema Murthivi Yessaya"] },
-    { title: "కన్న తండ్రి ఆదరించినట్లుగా", href: "songs/aradhanasongs/kannathandri.html", category: "worship", aliases: ["Kanna Thandri", "Kanna Thandri Adharinchinatuga"] },
-    { title: "కనులు మూసిన కనులు తెరిచినా", href: "songs/aradhanasongs/kannulu musina.html", category: "worship", aliases: ["Kannulu Musina", "Kanulu Musina Kanulu Therichina"] },
-    { title: "నా కొండ కోట నీవే", href: "songs/konda kota neeve.html", category: "worship", aliases: ["Konda Kota Neeve"] },
-    { title: "మౌనముగా ఉండకే ఓ మనసా", href: "songs/samadhi songs/mounamuga undake manasa.html", category: "worship", aliases: ["Mounamuga Undake Manasa"] },
-    { title: "నేడో రేపో నా ప్రియుడేసు", href: "songs/nedorepona.html", category: "worship", aliases: ["Nedorepona", "NedoRepo Na Priyudesu"] },
-    { title: "నీ వాక్యమే నన్ను బ్రతికించెను", href: "songs/nee vakyamenanu.html", category: "worship", aliases: ["Nee Vakyamenanu", "Nee Vakyame Nanu Brathikinchennu"] },
-    { title: "నిషేదించబడినది రాయి", href: "songs/neshedinchabadinadhi.html", category: "worship", aliases: ["Neshedinchabadinadhi", "Nishedhinchabadinadhi Rayii"] },
-    { title: "ప్రభు దయాళుడు", href: "songs/prabhu dhayaludu.html", category: "worship", aliases: ["Prabhu Dhayaludu"] },
-    { title: "స్తోత్రము స్తుతి చెల్లింతుము", href: "songs/shothramu suthi chelinthunu.html", category: "worship", aliases: ["Shothramu Suthi Chelinthunu", "Sthothramu Suthi Chelinthunu"] },
-    { title: "స్తుతియింతు నీ నామము", href: "songs/sthuthiyinthu nee namamu.html", category: "worship", aliases: ["Sthuthiyinthu Nee Namamu"] },
-    { title: "యేసయ్య మాట జీవపు ఊట", href: "songs/aradhanasongs/yessaya mata jevapu uta.html", category: "worship", aliases: ["Yessaya Mata Jeevapu Uta", "Yessaya Mata Jeevapu Oota"] },
-    { title: "యేసు మనయందు మనమే యేసు నందు", href: "songs/aradhanasongs/yesu mayandhu manamesu.html", category: "worship", aliases: ["Yesu Mayandhu Manamesu", "Yesu Manayandhu Manamesu Nandhu"] },
+    { title: "కన్న తండ్రి ఆదరించినట్లుగా", href: "songs/worship songs/kannathandri.html", category: "worship", aliases: ["Kanna Thandri", "Kanna Thandri Adharinchinatuga"] },
+    { title: "కనులు మూసిన కనులు తెరిచినా", href: "songs/worship songs/kannulu musina.html", category: "worship", aliases: ["Kannulu Musina", "Kanulu Musina Kanulu Therichina"] },
+    { title: "నా కొండ కోట నీవే", href: "songs/konda kota neeve.html", category: "praise", aliases: ["Konda Kota Neeve"] },
+    { title: "మౌనముగా ఉండకే ఓ మనసా", href: "songs/samadhi songs/mounamuga undake manasa.html", category: "samadhi", aliases: ["Mounamuga Undake Manasa"] },
+    { title: "నేడో రేపో నా ప్రియుడేసు", href: "songs/nedorepona.html", category: "praise", aliases: ["Nedorepona", "NedoRepo Na Priyudesu"] },
+    { title: "నీ వాక్యమే నన్ను బ్రతికించెను", href: "songs/nee vakyamenanu.html", category: "praise", aliases: ["Nee Vakyamenanu", "Nee Vakyame Nanu Brathikinchennu"] },
+    { title: "నిషేదించబడినది రాయి", href: "songs/neshedinchabadinadhi.html", category: "praise", aliases: ["Neshedinchabadinadhi", "Nishedhinchabadinadhi Rayii"] },
+    { title: "ప్రభు దయాళుడు", href: "songs/prabhu dhayaludu.html", category: "praise", aliases: ["Prabhu Dhayaludu"] },
+    { title: "స్తోత్రము స్తుతి చెల్లింతుము", href: "songs/shothramu suthi chelinthunu.html", category: "praise", aliases: ["Shothramu Suthi Chelinthunu", "Sthothramu Suthi Chelinthunu"] },
+    { title: "స్తుతియింతు నీ నామము", href: "songs/sthuthiyinthu nee namamu.html", category: "praise", aliases: ["Sthuthiyinthu Nee Namamu"] },
+    { title: "యేసయ్య మాట జీవపు ఊట", href: "songs/worship songs/yessaya mata jevapu uta.html", category: "worship", aliases: ["Yessaya Mata Jeevapu Uta", "Yessaya Mata Jeevapu Oota"] },
+    { title: "యేసు మనయందు మనమే యేసు నందు", href: "songs/worship songs/yesu mayandhu manamesu.html", category: "worship", aliases: ["Yesu Mayandhu Manamesu", "Yesu Manayandhu Manamesu Nandhu"] },
     { title: "యేసులోనే ఉన్నది నిత్యజీవము", href: "songs/yesuloney unadhi nithya.html", category: "worship", aliases: ["Yesuloney Unadhi Nithya"] },
-    { title: "షారోను పొలములో పూసిన", href: "songs/aradhanasongs/sharonu polamulo pusina.html", category: "worship", aliases: ["Sharonu Polamulo Pusina"] },
+    { title: "షారోను పొలములో పూసిన", href: "songs/worship songs/sharonu polamulo pusina.html", category: "worship", aliases: ["Sharonu Polamulo Pusina"] },
     { title: "కళ్యాణ రాగాల సందడిలో", href: "songs/wedding songs/kalyana ragala.html", category: "wedding", aliases: ["Kalyana Ragala", "Kalyana Ragala Sandhadilo"] },
     { title: "కళ్యాణం కమనీయం", href: "songs/wedding songs/kalyanam kamaniyam.html", category: "wedding", aliases: ["Kalyanam Kamaniyam"] },
     { title: "మధురం ఈ శుభ సమయం", href: "songs/wedding songs/madhuram e shubha.html", category: "wedding", aliases: ["Madhuram E Shubha", "Madhuram E Shubha Samayam"] },
@@ -71,8 +71,30 @@
     { title: "చిత్ర చిత్రాల వాడే మన యేసయ్య", href: "songs/sundayschoolsongs/chitra chitrala vade.html", category: "sunday-school", aliases: ["Chitra Chitrala Vade"] },
     { title: "పరిశుద్ధ పరిశుద్ధ", href: "songs/wedding songs/parishudha parishudha.html", category: "wedding", aliases: ["Parishudha Parishudha"] },
     { title: "వందనమే యేసునకు", href: "songs/wedding songs/vandhaname yesunaku.html", category: "wedding", aliases: ["Vandhaname Yesunaku"] },
-    { title: "కృపామయుడా నీలోన", href: "songs/hossanaministrysongs/krupamayuda neelona.html", category: "worship", aliases: ["Krupamayuda Neelona", "Krupamayuda Neelona Nivasimpajesinandhuna"] }
-  ];
+    { title: "కృపామయుడా నీలోన", href: "songs/hossanaministrysongs/krupamayuda neelona.html", category: "hossana", aliases: ["Krupamayuda Neelona", "Krupamayuda Neelona Nivasimpajesinandhuna"] },
+    {"title":"పల్లవి : ఆశ్చర్యమైన ప్రేమ కల్వరిలోని ప్రేమ మరణముకంటే","href":"songs/praise songs/acharyamaina prema.html","category":"praise","aliases":["acharyamaina prema"]},
+    {"title":"పల్లవి : ఆకాశ వాసులార యెహోవాను స్తుతియించుడి","href":"songs/praise songs/akaashaa vasulaara.html","category":"praise","aliases":["akaashaa vasulaara"]},
+    {"title":"ఆకాశ వాకిళ్ళు విప్పుతాడు పట్టరాని దీవెనలు కురిపిస్తాడు - 2","href":"songs/praise songs/akashavakillu vipputhadu.html","category":"praise","aliases":["akashavakillu vipputhadu"]},
+    {"title":"పల్లవి : ఆనందం సంతోషమే - నా యేసుని సన్నిదిలో","href":"songs/praise songs/anandham santhoshame nayesuni.html","category":"praise","aliases":["anandham santhoshame nayesuni"]},
+    {"title":"'పలవి : ఆయనే నా సంగీతము బలమైన కోటయును","href":"songs/praise songs/ayaney na sangeethamu.html","category":"praise","aliases":["ayaney na sangeethamu"]},
+    {"title":"భజియింతుము రారే యేసుని స్తోత్ర గీతముతో గళములెత్తి కీర్తింతుము శ్రేష్ఠ గానముతో (2) కొనియాడి పాడెదము కీర్తించి పొగడెదము (4) భజియింతుము॥","href":"songs/praise songs/bajiyinthumu raare yesuni.html","category":"praise","aliases":["bajiyinthumu raare yesuni"]},
+    {"title":"బంగారం అడుగలేదు వజ్రాల్ని అడుగలేదు హృదయాన్ని అడిగాడయ్యా","href":"songs/praise songs/bangaram adugaledhu.html","category":"praise","aliases":["bangaram adugaledhu"]},
+    {"title":"దేవ సంస్తుతి చేయవే మనసా శ్రీ-మంతుడగు","href":"songs/praise songs/deva samsthuthi cheyave.html","category":"praise","aliases":["deva samsthuthi cheyave"]},
+    {"title":"దేవది దేవుడు....మహోపకారుడు మహత్యము గల మహారాజు.........2","href":"songs/praise songs/devadhi devudu.html","category":"praise","aliases":["devadhi devudu"]},
+    {"title":"పల్లవి : దేవుని స్తుతియించుడి ఎల్లపుడు దేవుని స్తుతియించుడి.","href":"songs/praise songs/devuni sthuthiyinchudi yellapudu.html","category":"praise","aliases":["devuni sthuthiyinchudi yellapudu"]},
+    {"title":"పల్లవి : ఏ తెగులు నీ గుడారము సమీపించదయ్యా(2)","href":"songs/praise songs/e thegulu na gudaramu.html","category":"praise","aliases":["e thegulu na gudaramu"]},
+    {"title":"పల్లవి : ఎగురుతున్నది విజయపతాకం యేసురక్తమే మా జీవిత విజయం","href":"songs/praise songs/eguruthunnadhi vijayapathakam.html","category":"praise","aliases":["eguruthunnadhi vijayapathakam"]},
+    {"title":"ఎరుగని రీతిగా నన్ను దర్శించేనే నీ కృప (2) ఇంతవరకు కాచెనే చెంతనుండి నీ కృప అంతము వరకు నడిపించునే అంతేలేని నీ కృప","href":"songs/praise songs/erugani reethiga nanu.html","category":"praise","aliases":["erugani reethiga nanu"]},
+    {"title":"పల్లవి: నీ కృప చేతనే నను బ్రతికించితివి యేసయ్య '2'","href":"songs/praise songs/nee krupa chethaney.html","category":"praise","aliases":["nee krupa chethaney"]},
+    {"title":"ప॥ పాపంలేని నీతిమంతులు - ఎవరూ లేరండి పాపం వలన వచ్చే జీతం - నిత్యనకమండీ ఆ పాపం పోకుంటే - నీకు పరేషాన్ బాయి పరేషాన్ బాయి - పరేషాన్ బాయి","href":"songs/praise songs/papamuleni parishudhudu.html","category":"praise","aliases":["papamuleni parishudhudu"]},
+    {"title":"పరలోకంలో ఉన్నా నాయేసు","href":"songs/praise songs/paralokamulo unna na yesu.html","category":"praise","aliases":["paralokamulo unna na yesu"]},
+    {"title":"రాజా నీ సన్నిధిలోనే ఉంటానయ్య","href":"songs/praise songs/raja nee sanidhilone.html","category":"praise","aliases":["raja nee sanidhilone"]},
+    {"title":"యేసు నామం సుందర నామం","href":"songs/praise songs/sundhara sundhara namam.html","category":"praise","aliases":["sundhara sundhara namam"]},
+    {"title":"యెహోవాను నమ్మువారు సీయోను కొండ వలెనుందురు","href":"songs/praise songs/yehovanu nammuvaru.html","category":"praise","aliases":["yehovanu nammuvaru"]},
+    {"title":"పల్లవి : యేసయ్య నీ నామ గానం - నేపాడెద జీవితాంతం","href":"songs/praise songs/yessaya nee namaganam.html","category":"praise","aliases":["yessaya nee namaganam"]},
+    {"title":"యేసయ్యా నిన్ను చూడాలని ఆశ మెస్సయ్యా నిన్ను చేరాలని ఆశ (2)","href":"songs/praise songs/yessaya neenu chudalani asha.html","category":"praise","aliases":["yessaya neenu chudalani asha"]},
+    {"title":"యేసు రాజుగా వచ్చుచున్నాడు","href":"songs/praise songs/yesurajuga vachuchunadu.html","category":"praise","aliases":["yesurajuga vachuchunadu"]},
+    {"title":"(యేసు) రాజా నీ భవనములో","href":"songs/worship songs/raja nee bhavanamulo.html","category":"worship","aliases":["raja nee bhavanamulo"]}  ];
   const siteRoot = new URL(".", document.currentScript.src);
 
   const storage = {
@@ -196,7 +218,7 @@
     const category = document.getElementById("categoryFilter")?.value || "all";
     const onlyFavorites = document.getElementById("favoritesOnly")?.getAttribute("aria-pressed") === "true";
     let count = 0;
-    for (const type of ["worship", "wedding", "christmas", "samadhi", "communion", "sunday-school"]) {
+    for (const type of ["worship", "praise", "hossana", "wedding", "christmas", "samadhi", "communion", "sunday-school"]) {
       const section = catalog.querySelector(`[data-category="${type}"]`);
       const grid = section?.querySelector(".cards");
       if (!section || !grid) continue;
